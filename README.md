@@ -8,6 +8,8 @@
   </a>
 </p>
 
+[简体中文](./README.zh-CN.md) | English
+
 # Skills For Real Engineers
 
 [![skills.sh](https://skills.sh/b/mattpocock/skills)](https://skills.sh/mattpocock/skills)
